@@ -1,15 +1,18 @@
-LeetCode Solutions
+# LeetCode Solutions
 
 My LeetCode solutions, written in C++.
 
-Progress
+## Progress
 
-LeetCode progress by difficulty
+![LeetCode progress by difficulty](assets/progress.svg)
 
 Solved counts out of all LeetCode questions, updated on each push and weekly.
 
-Structure
+## Structure
+
+```
 cpp/
 └── 0344-reverse-string/
     ├── README.md      # problem statement and difficulty
     └── Solution.cpp   # my solution
+```
