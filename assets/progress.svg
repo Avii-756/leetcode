@@ -11,9 +11,9 @@
     <stop offset="1" stop-color="#fff" stop-opacity="0"/>
   </linearGradient>
   <rect width="600" height="210" rx="10" fill="#0d1117"/>
-  <text x="20" y="32" fill="#e6edf3" font-size="18" font-weight="bold">Problems solved: 21</text>
+  <text x="20" y="32" fill="#e6edf3" font-size="18" font-weight="bold">Problems solved: 22</text>
   <text x="20" y="62" fill="#00b8a3" font-weight="bold">Easy</text>
-  <text x="580" y="62" fill="#e6edf3" text-anchor="end">18 / 980 (1.8%)</text>
+  <text x="580" y="62" fill="#e6edf3" text-anchor="end">19 / 980 (1.9%)</text>
   <rect x="20" y="71" width="560" height="14" rx="7" fill="#30363d"/>
   <clipPath id="c0"><rect class="fill" x="20" y="71" width="14" height="14" rx="7"/></clipPath>
   <g clip-path="url(#c0)">
@@ -29,7 +29,7 @@
     <rect class="shine" x="-60" y="123" width="60" height="14" fill="url(#g)"/>
   </g>
   <text x="20" y="166" fill="#ff375f" font-weight="bold">Hard</text>
-  <text x="580" y="166" fill="#e6edf3" text-anchor="end">0 / 1000 (0.0%)</text>
+  <text x="580" y="166" fill="#e6edf3" text-anchor="end">0 / 1001 (0.0%)</text>
   <rect x="20" y="175" width="560" height="14" rx="7" fill="#30363d"/>
   <clipPath id="c2"><rect class="fill" x="20" y="175" width="0" height="14" rx="7"/></clipPath>
   <g clip-path="url(#c2)">
