@@ -11,9 +11,9 @@
     <stop offset="1" stop-color="#fff" stop-opacity="0"/>
   </linearGradient>
   <rect width="600" height="210" rx="10" fill="#0d1117"/>
-  <text x="20" y="32" fill="#e6edf3" font-size="18" font-weight="bold">Problems solved: 25</text>
+  <text x="20" y="32" fill="#e6edf3" font-size="18" font-weight="bold">Problems solved: 26</text>
   <text x="20" y="62" fill="#00b8a3" font-weight="bold">Easy</text>
-  <text x="580" y="62" fill="#e6edf3" text-anchor="end">21 / 980 (2.1%)</text>
+  <text x="580" y="62" fill="#e6edf3" text-anchor="end">22 / 980 (2.2%)</text>
   <rect x="20" y="71" width="560" height="14" rx="7" fill="#30363d"/>
   <clipPath id="c0"><rect class="fill" x="20" y="71" width="14" height="14" rx="7"/></clipPath>
   <g clip-path="url(#c0)">
